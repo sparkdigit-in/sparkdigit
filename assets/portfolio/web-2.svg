@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#590E1D"/>
+      <stop offset="1" stop-color="#8A1E32"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g6)"/>
+  <rect x="140" y="140" width="250" height="360" rx="20" fill="#101820"/>
+  <rect x="156" y="160" width="218" height="320" rx="8" fill="#F6F1EA"/>
+  <rect x="180" y="185" width="170" height="12" rx="6" fill="#590E1D"/>
+  <rect x="180" y="210" width="140" height="10" rx="5" fill="#650E1E" opacity="0.5"/>
+  <rect x="180" y="240" width="170" height="80" rx="8" fill="#F1DEDD"/>
+  <rect x="180" y="340" width="80" height="28" rx="7" fill="#590E1D"/>
+  <rect x="430" y="160" width="240" height="160" rx="10" fill="#F6F1EA" opacity="0.92"/>
+  <rect x="430" y="340" width="240" height="160" rx="10" fill="#F1DEDD" opacity="0.88"/>
+  <text x="400" y="550" font-family="Georgia, serif" font-size="22" fill="#F6F1EA" text-anchor="middle">Landing Page UI</text>
+</svg>

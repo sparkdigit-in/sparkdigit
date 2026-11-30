@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#650E1E"/>
+      <stop offset="1" stop-color="#8A1E32"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g5)"/>
+  <rect x="160" y="120" width="480" height="300" rx="14" fill="#101820"/>
+  <rect x="176" y="136" width="448" height="268" rx="6" fill="#F6F1EA"/>
+  <rect x="200" y="160" width="180" height="14" rx="7" fill="#590E1D"/>
+  <rect x="200" y="190" width="300" height="10" rx="5" fill="#650E1E" opacity="0.5"/>
+  <rect x="200" y="210" width="260" height="10" rx="5" fill="#650E1E" opacity="0.5"/>
+  <rect x="200" y="250" width="120" height="36" rx="8" fill="#590E1D"/>
+  <rect x="200" y="310" width="400" height="70" rx="10" fill="#F1DEDD"/>
+  <text x="400" y="470" font-family="Georgia, serif" font-size="24" fill="#F6F1EA" text-anchor="middle">Website Design</text>
+  <text x="400" y="500" font-family="Arial, sans-serif" font-size="15" fill="#F1DEDD" text-anchor="middle" opacity="0.85">E-commerce UI</text>
+</svg>

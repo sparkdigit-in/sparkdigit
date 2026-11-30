@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Social Media Portfolio | Spark Digits</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f2ee;
+    color: #191919;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.header {
+    text-align: center;
+    padding: 65px 20px 40px;
+}
+
+.header p {
+    color: #852638;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 12px;
+}
+
+.header h1 span {
+    color: #852638;
+}
+
+.header .subtitle {
+    color: #777;
+    letter-spacing: 0;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #852638;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.gallery {
+    max-width: 1250px;
+    margin: auto;
+    padding: 20px 25px 80px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.gallery a {
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+}
+
+.gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+}
+
+.gallery a:hover img {
+    transform: scale(1.04);
+}
+
+@media(max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .header {
+        padding-top: 45px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+
+    <p>OUR CREATIVE WORK</p>
+
+    <h1>Social Media <span>Designs.</span></h1>
+
+    <p class="subtitle">
+        Creative posts and campaigns designed by Spark Digits.
+    </p>
+
+    <a href="index.html#portfolio" class="back-link">
+        ← Back to Portfolio
+    </a>
+
+</header>
+
+<section class="gallery">
+
+    <a href="assets\portfolio\Akshar Dhosa Post.png" target="_blank">
+        <img src="assets\portfolio\Akshar Dhosa Post.png" alt="akshar dhosa post">
+    </a>
+
+    <a href="assets\portfolio\Ashutosh post.png" target="_blank">
+        <img src="assets\portfolio\Ashutosh post.png" alt="ashutosh post">
+    </a>
+
+    <a href="assets\portfolio\electromall post.png" target="_blank">
+        <img src="assets\portfolio\electromall post.png" alt="electromall post">
+    </a>
+
+    <a href="assets\portfolio\mantra post.png" target="_blank">
+        <img src="assets\portfolio\mantra post.png" alt="mantra post">
+    </a>
+
+    <a href="assets\portfolio\Marutinandan Education_Post.png" target="_blank">
+        <img src="assets\portfolio\Marutinandan Education_Post.png" alt="marutinandan education post">
+    </a>
+
+    <a href="assets\portfolio\rajmahel Post.png" target="_blank">
+        <img src="assets\portfolio\rajmahel Post.png" alt="rajmahel post">
+    </a>
+
+    <a href="assets\portfolio\Sakharam Cab Post.png" target="_blank">
+        <img src="assets\portfolio\Sakharam Cab Post.png" alt="sakharam cab post">
+    </a>
+
+    <a href="assets\portfolio\Vardhanam Post.png"target="_blank">
+        <img src="assets\portfolio\Vardhanam Post.png" alt="vardhanam post">
+    </a>
+
+</section>
+
+</body>
+</html>

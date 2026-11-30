@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Instagram Stories | Spark Digits</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5efec;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #590e1d;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #777;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #852638;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.video-gallery {
+    max-width: 1200px;
+    margin: 30px auto 70px;
+    padding: 0 25px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.video-container {
+    background: white;
+    padding: 10px;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+
+    transition: transform 0.3s ease;
+}
+
+.video-container:hover {
+    transform: translateY(-6px);
+}
+
+.video-container video {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+
+    display: block;
+    border-radius: 12px;
+    background: #111;
+}
+
+@media(max-width: 850px) {
+    .video-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .video-gallery {
+        grid-template-columns: 1fr;
+        max-width: 380px;
+    }
+}
+
+
+video {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    background: #111;
+}
+
+@media(max-width: 500px) {
+    .video-container {
+        margin: 20px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Instagram Stories</h1>
+
+    <p>Creative Stories by Spark Digits</p>
+
+    <a href="index.html#portfolio" class="back">
+        ← Back to Portfolio
+    </a>
+</header>
+
+
+<section class="video-gallery">
+
+    <!-- VIDEO 1 -->
+    <div class="video-container">
+            <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src="assets\videos\Ashutosh Reel.mp4"type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 2 -->
+    <div class="video-container">
+            <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src="assets\videos\Dhruvi Bridal Studio Reel.mp4"type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 3 -->
+    <div class="video-container">
+            <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src="assets\videos\Marutinandan Education Reel.mp4"type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 4 -->
+    <div class="video-container">
+            <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src="assets\videos\rajmahel reel.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 5 -->
+    <div class="video-container">
+            <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src="assets\videos\Vardhanam Interior Reel.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 6 -->
+    <div class="video-container">
+            <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src="assets\videos\GANESH REEL.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 7 -->
+    <div class="video-container">
+            <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src= "assets\videos\Vardhanam Interior Reel1.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 8 -->
+    <div class="video-container">
+           <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src="assets\videos\CAR REEL (1).mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 9 -->
+    <div class="video-container">
+           <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src="assets\videos\kumbh ghado  l ratan reel 20 oct.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- VIDEO 10 -->
+    <div class="video-container">
+           <video class="story-video"
+           controls
+           playsinline
+           preload="metadata">
+            <source src= "assets\videos\Decoration Reel.mp4"type="video/mp4">
+        </video>
+    </div>
+
+</section>
+
+
+<script>
+const videos = document.querySelectorAll('.story-video');
+
+videos.forEach(video => {
+
+    // Mouse enters video
+    video.addEventListener('mouseenter', () => {
+        video.muted = true;
+        video.play();
+    });
+
+    // Mouse leaves video
+    video.addEventListener('mouseleave', () => {
+        video.pause();
+        video.currentTime = 0;
+    });
+
+});
+</script>
+
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Instagram Stories | Spark Digits</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5efec;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #590e1d;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #777;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #852638;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.video-container {
+    max-width: 380px;
+    margin: 25px auto 60px;
+    padding: 12px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+video {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    background: #111;
+}
+
+@media(max-width: 500px) {
+    .video-container {
+        margin: 20px 15px;
+    }
+}
+</style>
+</head>
+
+
