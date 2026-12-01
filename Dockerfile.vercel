@@ -10,8 +10,8 @@ COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
 RUN composer install --no-dev --optimize-autoloader
 
-ENV SERVER_NAME=:8080
+ENV SERVER_NAME=:80
 
-EXPOSE 8080
+EXPOSE 80
 
 CMD ["frankenphp", "php-server", "--listen", ":8080", "--root", "/app"]
