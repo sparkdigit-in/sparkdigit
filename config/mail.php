@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'smtp_username' => 'sparkdigit.in@gmail.com',
-    'smtp_password' => 'hrmeovbxaslsmayy',
-    'admin_email' => 'sparkdigit.in@gmail.com'
+    'smtp_username' => getenv('SMTP_USERNAME') ?: '',
+    'smtp_password' => getenv('SMTP_PASSWORD') ?: '',
+    'admin_email' => getenv('ADMIN_EMAIL') ?: ''
 ];
