@@ -14,4 +14,4 @@ ENV SERVER_NAME=:80
 
 EXPOSE 80
 
-CMD ["frankenphp", "php-server", "--listen", ":8080", "--root", "/app"]
+CMD ["frankenphp", "php-server", "--listen", ":80", "--root", "/app"]
